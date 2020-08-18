@@ -65,18 +65,25 @@ let coachmark = AndesCoachMarkView(model: model)
 ​
 The `style` duration is specified with an enum containing three different values:
 ​
-- **rectangle** - The most common case. 
+- **rectangle** - The most common case
 - **circle** - Use it only if the view to point is a circle
 
 
 ## Some considerations 
 ​
-`start()` method must use it so that the coachmark show up on the screen. 
+`start()` method must be used so that the coachmark show up on the screen.
 ​
-If you need to track you will need to subscribe to the callback
-​
+
+If you need perform custom actions (tracking) you could use the callbacks delegate:
+
+- **didClose**
+- **didNext**
+
+```swift
+coachmark.delegate = self
+```
+
 ## Let's see it in action
 ​
-![andes-snackbar](https://user-images.githubusercontent.com/8599681/86147377-b1ab1f80-bacf-11ea-89c5-6fdd38d23404.gif)
-Collapse
+![andes-coachmark](https://user-images.githubusercontent.com/42151272/90563116-b314d200-e179-11ea-9d4c-ebad25c7add2.gif)
 
